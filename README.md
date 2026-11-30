@@ -22,6 +22,7 @@ A clean, syllabus-aligned Java desktop application to record income and expenses
 Java Project/
 ├── pom.xml
 ├── mvnw.cmd
+├── LaunchApp.bat
 ├── README.md
 └── src/main/
     ├── resources/
@@ -54,17 +55,20 @@ Java Project/
 ### Prerequisites
 - **Java JDK 17+**
 
-### Option 1: Using the included Maven Wrapper (No Maven install needed)
+### Option 1: One-Click Launcher (Windows Explorer)
+Double-click `LaunchApp.bat` in the project folder (or create a Desktop shortcut to it).
+
+### Option 2: Using the included Maven Wrapper (No Maven install needed)
 ```bat
 .\mvnw.cmd javafx:run
 ```
 *(Automatically downloads Apache Maven 3.9.9 into `%USERPROFILE%\.m2\wrapper` on first run if `mvn` is not on your PATH.)*
 
-### Option 2: Using VS Code / IntelliJ IDEA / Eclipse
+### Option 3: Using VS Code / IntelliJ IDEA / Eclipse
 1. Open this folder as a **Maven Project** so your IDE downloads `javafx-controls` and `sqlite-jdbc`.
 2. In VS Code's **Maven** sidebar (`JAVA PROJECTS` / `MAVEN`), expand `expense-tracker-fx` → `Plugins` → `javafx` → run `javafx:run`, **or** open `src/main/java/com/expensetracker/Main.java` and click **Run**.
 
-### Option 3: If Maven is already installed globally
+### Option 4: If Maven is already installed globally
 ```bash
 mvn javafx:run
 ```
